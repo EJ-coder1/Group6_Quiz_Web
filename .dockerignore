@@ -1,0 +1,6 @@
+target
+data
+.git
+*.jar
+*.bin
+.env

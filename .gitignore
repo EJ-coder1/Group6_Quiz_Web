@@ -1,0 +1,9 @@
+target/
+data/
+*.bin
+*.tmp
+*.lock
+*.log
+*.jar
+.env
+nbproject/private/
